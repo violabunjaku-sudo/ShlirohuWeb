@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHLIROHU – Dëgjohemi pa u parë. Mbështetemi pa u njohur.</title>
+  <meta name="description" content="SHLIROHU është platforma e shëndetit mendor ku mund të flasësh lirshëm, anonimisht, pa gjykim. Bashkohu sot." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">SHLIROHU</a>
+      <ul class="nav-links">
+        <li><a href="#problem">Problemi</a></li>
+        <li><a href="#solution">Zgjidhja</a></li>
+        <li><a href="#features">Karakteristikat</a></li>
+        <li><a href="#privacy">Privatësia</a></li>
+        <li><a href="#vision">Vizioni</a></li>
+      </ul>
+      <a href="#download" class="btn-nav">Shkarko</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#problem">Problemi</a>
+      <a href="#solution">Zgjidhja</a>
+      <a href="#features">Karakteristikat</a>
+      <a href="#privacy">Privatësia</a>
+      <a href="#vision">Vizioni</a>
+      <a href="#download" class="btn-nav">Shkarko App-in</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="badge animate-fade-up">
+        <span class="badge-dot"></span>
+        Platforma #1 e Shëndetit Mendor në Kosovë
+      </div>
+      <h1 class="hero-title animate-fade-up delay-1">
+        SHLIROHU
+        <span class="gradient-text">Dëgjohemi pa u parë.</span>
+        <span class="gradient-text-2">Mbështetemi pa u njohur.</span>
+      </h1>
+      <p class="hero-sub animate-fade-up delay-2">
+        Një hapësirë e sigurt, anonime dhe e ngrohtë ku mund të flasësh lirshëm — pa frikë, pa gjykim, pa identitet.
+      </p>
+      <div class="hero-cta animate-fade-up delay-3">
+        <a href="#download" class="btn-primary" id="cta-download">
+          <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6z" fill="currentColor"/><path d="M4 18h16v2H4z" fill="currentColor"/></svg>
+          Shkarko App-in
+        </a>
+        <a href="#features" class="btn-ghost">
+          Zbulo si funksionon
+          <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+      <div class="hero-trust animate-fade-up delay-4">
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="rgba(100,200,255,0.2)" stroke="#64c8ff" stroke-width="1.5"/></svg>
+          <span>End-to-End Enkriptim</span>
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="7" r="4" stroke="#a78bfa" stroke-width="1.5"/></svg>
+          <span>100% Anonim</span>
+        </div>
+        <div class="trust-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4" stroke="#34d399" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="9" stroke="#34d399" stroke-width="1.5"/></svg>
+          <span>Pa gjykim</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-illustration animate-fade-up delay-3">
+      <div class="phone-mockup">
+        <div class="phone-screen">
+          <div class="app-header">
+            <div class="app-avatar">👤</div>
+            <div>
+              <div class="app-name">Hëna_7429</div>
+              <div class="app-status">● Online</div>
+            </div>
+          </div>
+          <div class="chat-bubble incoming">
+            Sot ndihem pak i/e humbur... nuk di ku të filloj.
+          </div>
+          <div class="chat-bubble outgoing">
+            Jam këtu. Nuk ke nevojë të dish nga të fillosh. 💙
+          </div>
+          <div class="chat-bubble incoming">
+            Faleminderit që dëgjon. Nuk kisha ku të flisja.
+          </div>
+          <div class="mood-tracker-widget">
+            <div class="mood-label">Si ndihesh sot?</div>
+            <div class="mood-emojis">
+              <span>😔</span><span class="active">😐</span><span>😶</span><span>😊</span><span>😄</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM SECTION -->
+  <section class="problem-section" id="problem">
+    <div class="container">
+      <div class="section-label">Realiteti</div>
+      <h2 class="section-title">Shumica prej nesh<br/>heshtim kur duhet të flasim</h2>
+      <p class="section-sub">Shoqëria na mëson të mbajmë gjithçka brenda. Kjo nuk është forcë — është barrë.</p>
+
+      <div class="stats-grid">
+        <div class="stat-card" data-aos="fade-up">
+          <div class="stat-number" data-target="9">0</div>
+          <div class="stat-suffix">në 10</div>
+          <div class="stat-desc">individë mbajnë ndjenjat brenda dhe nuk i shprehin kurrë</div>
+          <div class="stat-bar"><div class="stat-fill" style="width:90%"></div></div>
+        </div>
+        <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="stat-number" data-target="23">0</div>
+          <div class="stat-suffix">%</div>
+          <div class="stat-desc">e personave nuk mund t'i identifikojnë ndjenjat e veta (aleksitimi)</div>
+          <div class="stat-bar"><div class="stat-fill" style="width:23%"></div></div>
+        </div>
+        <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="stat-number" data-target="70">0</div>
+          <div class="stat-suffix">%</div>
+          <div class="stat-desc">e të rinjve kosovarë nuk kërkojnë kurrë ndihmë profesionale</div>
+          <div class="stat-bar"><div class="stat-fill" style="width:70%"></div></div>
+        </div>
+      </div>
+
+      <div class="stigma-box">
+        <div class="stigma-icon">💬</div>
+        <div>
+          <h3>Stigma është reale</h3>
+          <p>Në Prishtinë dhe qytetet tona, "me fol për ndjenjat" ende konsiderohet dobësi. <strong>SHLIROHU</strong> ekziston për ta ndryshuar këtë.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION SECTION -->
+  <section class="solution-section" id="solution">
+    <div class="container">
+      <div class="section-label">Zgjidhja</div>
+      <h2 class="section-title">Tre shtylla që të mbajnë</h2>
+      <p class="section-sub">SHLIROHU është ndërtuar mbi parimet që ti meriton: siguri, anonimitet dhe mbështetje e vërtetë.</p>
+      <div class="pillars-grid">
+        <div class="pillar-card" id="pillar-safe">
+          <div class="pillar-icon">🔒</div>
+          <h3>E Sigurt</h3>
+          <p>Çdo mesazh është i enkriptuar. Asnjë të dhënë personale nuk kërkohet. Serverët tanë nuk ruajnë identitetin tënd.</p>
+          <div class="pillar-features">
+            <span>✓ AES-256 Encryption</span>
+            <span>✓ Zero-knowledge arkitekturë</span>
+            <span>✓ Pa logging të IP</span>
+          </div>
+        </div>
+        <div class="pillar-card featured" id="pillar-anon">
+          <div class="pillar-badge">Kryesorja</div>
+          <div class="pillar-icon">👻</div>
+          <h3>Anonime</h3>
+          <p>Username-i yt gjenerohet automatikisht dhe rastësisht. <strong>Askush nuk do të dijë kush je</strong> — as ne.</p>
+          <div class="username-demo">
+            <span class="username-label">Emri yt automatik:</span>
+            <div class="username-display" id="usernameDisplay">Hëna_7429</div>
+            <button class="btn-regenerate" id="regenBtn">⟳ Gjenero tjetër</button>
+          </div>
+        </div>
+        <div class="pillar-card" id="pillar-support">
+          <div class="pillar-icon">🤝</div>
+          <h3>Mbështetëse</h3>
+          <p>Nuk je vetëm. Mijëra njerëz si ti janë këtu, gati të dëgjojnë pa gjykim dhe të ndajnë përvojat e tyre.</p>
+          <div class="pillar-features">
+            <span>✓ Peer-to-peer support</span>
+            <span>✓ Grupe tematike</span>
+            <span>✓ Mbikëqyrje me AI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="section-label">Karakteristikat</div>
+      <h2 class="section-title">Gjithçka që ke nevojë,<br/>në një vend të sigurt</h2>
+      <div class="features-grid">
+
+        <div class="feature-card" data-feature="groups">
+          <div class="feature-icon-wrap" style="--clr: #6366f1">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="#6366f1" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="9" cy="7" r="4" stroke="#6366f1" stroke-width="1.8"/>
+              <path d="M23 21v-2a4 4 0 00-3-3.87" stroke="#6366f1" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M16 3.13a4 4 0 010 7.75" stroke="#6366f1" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Grupe Anonime</h3>
+          <p>Bashkohu në grupe sipas temave — ankthi, depresioni, marrëdhëniet — pa zbuluar kurrë emrin tënd real.</p>
+          <div class="feature-tag">Pa emra realë</div>
+        </div>
+
+        <div class="feature-card" data-feature="mood">
+          <div class="feature-icon-wrap" style="--clr: #ec4899">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+              <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke="#ec4899" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Mood Tracker</h3>
+          <p>Gjurmo gjendjen tënde emocionale çdo ditë. Shko mbrapa, shiko modelet dhe kuptoji veten më mirë.</p>
+          <div class="feature-tag">Insights personale</div>
+        </div>
+
+        <div class="feature-card" data-feature="diary">
+          <div class="feature-icon-wrap" style="--clr: #f59e0b">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+              <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="#f59e0b" stroke-width="1.8"/>
+              <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Ditari Personal</h3>
+          <p>Shkruaj pa kufizime. Ditari yt është i enkriptuar dhe vetëm ti ke qasje — privatësi absolute.</p>
+          <div class="feature-tag">E2E Enkriptuar</div>
+        </div>
+
+        <div class="feature-card" data-feature="matching">
+          <div class="feature-icon-wrap" style="--clr: #10b981">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="#10b981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Peer Matching</h3>
+          <p>Sistemi ynë inteligjent të lidh me persona që kanë kaluar situata të ngjashme — bazuar në ndjenja, jo identitet.</p>
+          <div class="feature-tag">AI-powered</div>
+        </div>
+
+        <div class="feature-card" data-feature="forums">
+          <div class="feature-icon-wrap" style="--clr: #3b82f6">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+              <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Forume Specifike</h3>
+          <p>Diskutime të thella mbi tema si ankthi social, traumat, marrëdhëniet dhe shumë të tjera — moderuar me kujdes.</p>
+          <div class="feature-tag">Moderim 24/7</div>
+        </div>
+
+        <div class="feature-card" data-feature="security">
+          <div class="feature-icon-wrap" style="--clr: #8b5cf6">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#8b5cf6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M9 12l2 2 4-4" stroke="#8b5cf6" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Siguri me AI</h3>
+          <p>Mbikëqyrje inteligjente që zbulon dhe bllokon çdo sjellje abuzive, duke e mbajtur hapësirën të sigurt për të gjithë.</p>
+          <div class="feature-tag">Real-time protection</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVACY SECTION -->
+  <section class="privacy-section" id="privacy">
+    <div class="container">
+      <div class="privacy-inner">
+        <div class="privacy-text">
+          <div class="section-label">Privatësia</div>
+          <h2 class="section-title">Askush nuk do të dijë<br/><span class="gradient-text">kush je ti</span></h2>
+          <p>Username-i yt gjenerohet rastësisht nga sistemi — sepse <strong>kush je ti nuk duhet të dihet kurrë</strong>. Kjo nuk është veçori — është premtimi ynë.</p>
+
+          <div class="privacy-promises">
+            <div class="promise-item">
+              <div class="promise-check">✓</div>
+              <div>
+                <strong>Username 100% i rastësishëm</strong>
+                <p>Sistemi gjeneron automatikisht emrin tënd — askush nuk mund ta lidhë me ty.</p>
+              </div>
+            </div>
+            <div class="promise-item">
+              <div class="promise-check">✓</div>
+              <div>
+                <strong>Zero metadata logging</strong>
+                <p>Nuk ruajmë IP, kohë, apo asnjë gjurmë dixhitale.</p>
+              </div>
+            </div>
+            <div class="promise-item">
+              <div class="promise-check">✓</div>
+              <div>
+                <strong>Fshi çdo gjë me një klik</strong>
+                <p>Llogaria dhe të gjitha të dhënat fshihen plotësisht, në çdo moment.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="privacy-visual">
+          <div class="privacy-card">
+            <div class="privacy-card-header">
+              <div class="lock-icon">🔒</div>
+              <h3>Profili yt është i padukshëm</h3>
+            </div>
+            <div class="privacy-layers">
+              <div class="layer">
+                <div class="layer-icon">👤</div>
+                <div class="layer-info">
+                  <span class="layer-name">Identiteti real</span>
+                  <span class="layer-status hidden">I fshehur</span>
+                </div>
+              </div>
+              <div class="layer-arrow">↓ <span>E2E Enkriptim</span></div>
+              <div class="layer">
+                <div class="layer-icon">🤖</div>
+                <div class="layer-info">
+                  <span class="layer-name">Username: Hëna_7429</span>
+                  <span class="layer-status safe">I sigurt</span>
+                </div>
+              </div>
+              <div class="layer-arrow">↓ <span>Zero Knowledge</span></div>
+              <div class="layer">
+                <div class="layer-icon">💬</div>
+                <div class="layer-info">
+                  <span class="layer-name">Mesazhet e tua</span>
+                  <span class="layer-status safe">Private</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD SECTION -->
+  <section class="download-section" id="download">
+    <div class="container">
+      <div class="download-inner">
+        <div class="download-orb1"></div>
+        <div class="download-orb2"></div>
+        <h2 class="section-title">Gati të marrësh frymë?</h2>
+        <p class="section-sub">Bashkohu me mijëra njerëz që kanë zgjedhur të flasin — pa frikë, pa gjykim, anonimisht.</p>
+        <div class="download-buttons">
+          <a href="#" class="btn-store" id="btn-appstore">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <div>
+              <span class="store-label">Shkarko nga</span>
+              <span class="store-name">App Store</span>
+            </div>
+          </a>
+          <a href="#" class="btn-store" id="btn-playstore">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M3 20.5v-17c0-.83.94-1.3 1.6-.8l15 8.5c.6.34.6 1.26 0 1.6l-15 8.5c-.66.5-1.6.03-1.6-.8z"/></svg>
+            <div>
+              <span class="store-label">Shkarko nga</span>
+              <span class="store-name">Google Play</span>
+            </div>
+          </a>
+        </div>
+        <p class="download-note">🔒 Falas • Anonim • Pa nevojë për regjistrim</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER / VISION -->
+  <footer class="footer" id="vision">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">SHLIROHU</div>
+          <p class="footer-tagline">Dëgjohemi pa u parë.<br/>Mbështetemi pa u njohur.</p>
+          <div class="footer-mission">
+            <h3>🌆 Misioni ynë</h3>
+            <p>Në Prishtinë, Prizren, Gjakova dhe kudo nëpër Kosovë — <strong>"me fol" nuk është turp</strong>. SHLIROHU ekziston për të thyer stigmën e shëndetit mendor, duke krijuar një hapësirë ku çdo zë dëgjohet, madje edhe ai i padukshëm.</p>
+            <p>Besojmë se çdo njeri meriton mbështetje — pa pasur nevojë të tregojë emrin, fytyrën apo historinë e plotë.</p>
+          </div>
+        </div>
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <h4>Platforma</h4>
+            <a href="#">Grupe Anonime</a>
+            <a href="#">Mood Tracker</a>
+            <a href="#">Ditari Personal</a>
+            <a href="#">Peer Matching</a>
+            <a href="#">Forume</a>
+          </div>
+          <div class="footer-col">
+            <h4>Siguria</h4>
+            <a href="#">Politika e Privatësisë</a>
+            <a href="#">Enkriptimi</a>
+            <a href="#">Anonimizia</a>
+            <a href="#">Kushtet e Shërbimit</a>
+          </div>
+          <div class="footer-col">
+            <h4>Na kontakto</h4>
+            <a href="#">hello@shlirohu.app</a>
+            <a href="#">Instagram</a>
+            <a href="#">TikTok</a>
+            <a href="#">Shtyp & Media</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 SHLIROHU. Të gjitha të drejtat e rezervuara. Ndërtuar me 💙 për shëndetin mendor.</p>
+        <p class="footer-disclaimer">SHLIROHU nuk është shërbim urgjence. Nëse jeni në krizë, kontaktoni <strong>linjën e ndihmës: 0800 77 777</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
